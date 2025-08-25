@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    border-color: hsl(220, 13%, 91%);
+  }
+  body {
+    @apply bg-bg font-sans antialiased;
+  }
+}
+
+@layer components {
+  .container {
+    @apply max-w-6xl mx-auto px-5;
+  }
+  
+  .btn-primary {
+    @apply bg-primary text-white px-6 py-3 rounded-lg font-medium hover:opacity-90 transition-opacity duration-200;
+  }
+  
+  .btn-secondary {
+    @apply bg-white text-text-primary border border-gray-200 px-6 py-3 rounded-lg font-medium hover:bg-gray-50 transition-colors duration-200;
+  }
+  
+  .btn-outline {
+    @apply border border-primary text-primary px-6 py-3 rounded-lg font-medium hover:bg-primary hover:text-white transition-colors duration-200;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-3 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent;
+  }
+  
+  .card {
+    @apply bg-surface rounded-xl shadow-card p-6;
+  }
+  
+  .modal-overlay {
+    @apply fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50;
+  }
+  
+  .modal-content {
+    @apply bg-surface rounded-xl shadow-modal p-8 max-w-md w-full mx-4;
+  }
+}
